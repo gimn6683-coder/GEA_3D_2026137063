@@ -10,14 +10,15 @@ public class ArrayPractice : MonoBehaviour
 
     void ShowGolds()
     {
-        int total = 0;
-        for (int i = 0; i < golds.Length; i++)
+
+
+        /*for (int i = 0; i < golds.Length; i++)
         {
             Debug.Log(i + "번: " + golds[i]);
             total += golds[i];
         }
         Debug.Log("합계 " + total);
-
+        */
 
     }
 

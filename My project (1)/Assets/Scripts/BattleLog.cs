@@ -16,13 +16,7 @@ public class BattleLog : MonoBehaviour
         int criticalLine = 0;
         int damages = 0;
 
-        foreach (int hp in damages)
-        {
 
-
-
-
-        }
 
 
 
