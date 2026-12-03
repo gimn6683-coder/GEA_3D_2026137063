@@ -424,11 +424,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 1939251326}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 6232d1b32f8ef974a853b2d7e0700815, type: 3}
+  m_Script: {fileID: 11500000, guid: ddd35027bb687c14e9179f6f363ace35, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Lesson10Script
-  expPerKill: 35000
-  killCount: 3
+  m_EditorClassIdentifier: Assembly-CSharp::InheritPractice
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
